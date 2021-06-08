@@ -3,7 +3,7 @@
 - Carlos Lavado Mahia
 - Dionisio González Jiménez
 
-** Descripción de los ficheros:**
+**Descripción de los ficheros:**
 
 - **README**--> archivo con los componentes del trabajo, una descripción del origen del CSV, autor y enlace dónde está ubicado, junto con una visión general del proyecto (limpieza y análisis de los datos). Además, incluye todas las librerías que son necesarias para la ejecución del código
 
