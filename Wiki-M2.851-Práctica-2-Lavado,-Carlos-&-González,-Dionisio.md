@@ -13,6 +13,8 @@
 
 - **World_GDP_patterns.R (carpeta "code")**--> muestra el código que se ha realizado en R para nuestro proyecto.
 
+- **World_GDP_pattens.html (carpeta "code")**--> muestra el output del código que se ha realizado en R en formato html.
+
 - **M2.851_Practica_2.pdf**--> archivo PDF con todas las respuestas a la práctica 2 de la asignatura M2.851 ("Tipología y ciclo de vida de los datos") de la Universitat Oberta de Catalunya.
 
 
